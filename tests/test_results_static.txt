@@ -1,0 +1,75 @@
+[PASS] layout meta candidate_filter_mode=pinyin
+[PASS] layout key 1 keycap -> ㄅ ㄉ ㄚ (no digit; primary label ㄚ)
+[PASS] layout key 2 keycap -> ㄍ ㄐ ㄞ ㄧ (no digit; primary label ㄧ)
+[PASS] layout key 3 keycap -> ㄓ ㄗ ㄢ ㄦ (no digit; primary label ㄦ)
+[PASS] layout key 4 keycap -> ㄆ ㄊ ㄛ (no digit; primary label ㄛ)
+[PASS] layout key 5 keycap -> ㄎ ㄑ ㄟ ㄨ (no digit; primary label ㄨ)
+[PASS] layout key 6 keycap -> ㄔ ㄘ ㄣ (no digit; primary label ㄣ)
+[PASS] layout key 7 keycap -> ㄇ ㄋ ㄜ ㄝ (no digit; primary label ㄝ)
+[PASS] layout key 8 keycap -> ㄏ ㄒ ㄠ ㄩ (no digit; primary label ㄩ)
+[PASS] layout key 9 keycap -> ㄕ ㄙ ㄤ ㄥ (no digit; primary label ㄥ)
+[PASS] layout key 0 keycap -> ㄈ ㄌㄡ ㄖ (no digit; primary label ㄖ)
+[PASS] layout no 7↓ key; third row right has a plain digit 0 key
+[PASS] layout key 0 has same MacroKey weight/style as 1-9
+[PASS] layout english qwerty preserved
+[PASS] bottom row order includes ㄖ / 声调 / 数字 and 6 keys
+[PASS] number key switches to __layer__:数字
+[PASS] numeric layer has 4x3 keys, digits 0-9 via literal text, backspace and return-to-letters
+[PASS] algebra token rules present
+[PASS] every algebra rule obeys fixed Zhuyin->T9 mapping (0 is ㄈㄌㄡㄖ, separator U+200B)
+[PASS] fo token derives 0<ZWSP>4
+[PASS] lou token derives 0<ZWSP>0
+[PASS] ou token derives 0
+[PASS] ru token derives 0<ZWSP>5
+[PASS] speller alphabet includes 0
+[PASS] speller initials includes 0
+[PASS] speller delimiter includes U+200B zero-width separator
+[PASS] preedit_format strips U+200B and maps !@#$ to tone marks; no 7↓
+[PASS] lua tone processor and comment filter registered
+[PASS] spelling_hints/always_show_comments enabled
+[PASS] schema v1.0.5 has both t2s (zh_hans) and s2t (zh_hant) simplifiers in filter order
+[PASS] every dictionary token has an algebra rule
+[PASS] no trailing tone digits in dictionary codes
+[PASS] no multi-character word is attached to a single-symbol prefix group
+[PASS] single-symbol entries use single Zhuyin symbols (bare initials or complete single-symbol syllables)
+[PASS] ㄅ prefix group includes 八/把/白/半/包/北/本 and not 阿基米德/怕
+[PASS] ㄆ prefix group includes 怕/篇/拍/跑/派/平
+[PASS] ㄈ prefix group includes 佛/乏/付
+[PASS] all 14022 single-char entries have a single-symbol prefix (including ㄧ/ㄨ/ㄩ)
+[PASS] v1.0.5 high-weight shorthand entries exist (你需要/没问题/头儿)
+[PASS] 八 has full syllable token ㄅㄚ
+[PASS] 佛 has syllable token ㄈㄛ
+[PASS] 你好 has full toned code ㄋㄧˇ ㄏㄠˇ
+[PASS] 打印 has full toned code ㄉㄚˇ ㄧㄣˇ? -> ㄧㄣˋ
+[PASS] 打击乐器 exists for t2s conversion test
+[PASS] dictionary header records rime-ice/pinyin_simp sources and licenses
+[PASS] enable_sentence is enabled for full-input fallback
+[PASS] multi-candidate fallback composition is configured (100 sentences / 20 homophones / cutoff 1.0)
+[PASS] comment filter has sentence annotation fallback, tab drill-down mode and hidden comments by default
+[PASS] comment filter has greedy annotation fallback for user-dictionary phrase preedit
+[PASS] comment filter syncs zh_hant with zh_hans, uses canonical commit text and learned_phrases.tsv
+[PASS] tone processor treats 0 as digit 0 and cleans Return raw commit
+[PASS] dictionary contains 你好啊 with code ㄋㄧˇ ㄏㄠˇ ㄚ
+[PASS] dictionary contains 中文 with code ㄓㄨㄥˉ ㄨㄣˊ
+[PASS] dictionary contains 输入法 with code ㄕㄨˉ ㄖㄨˋ ㄈㄚˇ
+[PASS] dictionary contains 点赞 with code ㄉㄧㄢˇ ㄗㄢˋ
+[PASS] dictionary contains 九宫格 with code ㄐㄧㄡˇ ㄍㄨㄥˉ ㄍㄜˊ
+[PASS] dictionary contains 中州鹅 with code ㄓㄨㄥˉ ㄓㄡˉ ㄜˊ
+[PASS] dictionary contains 银行 with code ㄧㄣˊ ㄏㄤˊ
+[PASS] dictionary contains 什么 with code ㄕㄣˊ ㄇㄜ
+[PASS] dictionary contains 吖 with code ㄚˉ
+[PASS] dictionary contains 锕 with code ㄚˉ
+[PASS] dictionary contains 别这样 with code ㄅㄧㄝˊ ㄓㄜˋ ㄧㄤˋ
+[PASS] dictionary contains 别担心 with code ㄅㄧㄝˊ ㄉㄢˉ ㄒㄧㄣˉ
+[PASS] dictionary contains 行吧 with code ㄒㄧㄥˊ ㄅㄚ
+[PASS] dictionary contains 一切顺利 with code ㄧˉ ㄑㄧㄝˋ ㄕㄨㄣˋ ㄌㄧˋ
+[PASS] dictionary has no tokens outside the fixed symbol set
+[PASS] lua/zhuyin_t9/tone_cycle.lua exists
+[PASS] lua/zhuyin_t9/comment.lua exists
+[PASS] lua/zhuyin_t9/annotations.tsv exists
+[PASS] annotations.tsv has 94423 merged entries with Zhuyin annotations
+[PASS] annotations.tsv rows have one toned syllable per character and bracketed annotations
+[PASS] annotations.tsv keeps all original Zhuyin entries (with modern additions on top)
+[PASS] public package source contains no personal learned_phrases.tsv or userdb files
+
+STATIC TOTAL: 0 failed

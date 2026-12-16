@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+    <string name="swipe_symbol_behavior">Auto</string>
+    <string name="settings_ui_palette">system</string>
+    <boolean name="toolbar_num_row_on_password" value="true" />
+    <boolean name="inline_suggestions" value="true" />
+    <string name="expanded_candidate_style">Grid</string>
+    <boolean name="settings_initialized" value="true" />
+    <string name="space_long_press_behavior">None</string>
+    <int name="clipboard_limit_media" value="100" />
+    <string name="settings_ui_mode">system</string>
+    <boolean name="space_swipe_move_cursor" value="true" />
+    <boolean name="reset_keyboard_on_focus_change" value="true" />
+    <int name="split_keyboard_gap_percent" value="20" />
+    <string name="theme_random_slot">{"themeJson":"{\"name\":\"随机主题\",\"isDark\":true,\"backgroundColor\":-14016729,\"barColor\":-12308673,\"keyboardColor\":-14016729,\"keyBackgroundColor\":-10997170,\"keyTextColor\":-1251093,\"candidateTextColor\":-1251093,\"candidateLabelColor\":-4233097,\"candidateCommentColor\":-4804684,\"altKeyBackgroundColor\":-10404520,\"altKeyTextColor\":-1251093,\"accentKeyBackgroundColor\":-3841421,\"accentKeyTextColor\":-14476772,\"keyPressHighlightColor\":863123299,\"keyShadowColor\":-7384449,\"popupBackgroundColor\":-10533800,\"popupTextColor\":-592651,\"spaceBarColor\":-10404520,\"dividerColor\":-7710851,\"clipboardEntryColor\":-10076089,\"genericActiveBackgroundColor\":-4102538,\"genericActiveForegroundColor\":-1909023,\"waterRippleColor\":-2135801258,\"version\":\"2.1\"}","candidateColors":{"keyBackground":"#58324e","keyPressed":"#723763","keyBorderStroke":"#8f527f","keyText":"#ece8eb","specialKeyBackground":"#613d58","specialKeyPressed":"#773c68","specialKeyBorderStroke":"#8f527f","specialKeyText":"#ece8eb","accentKeyBackground":"#c56273","accentKeyPressed":"#b24256","accentKeyBorderStroke":"#be4f63","accentKeyText":"#231a1c","altText":"#b6afb4","background":"#2a1f27","panel.background":"#442f3f","panel.toolbarText":"#e2dee1","panel.toolbarActived":"#c16676","panel.toolbarIcon":"#e2dee1","panel.candidateBackground":"#442f3f","panel.candidateText":"#ece8eb","panel.candidateIndex":"#bf6877","panel.candidateDivider":"#8a577d","panel.toolbarPressed":"#664047","pinner.background":"#663e5b","pinner.textColor":"#ece8eb","pinner.secondaryTextColor":"#b6afb4","toastBackground":"#5f4458","toastText":"#f6f4f5"},"scheme":"analogous","baseHue":315.3890851478459,"accentHue":349.2431172419708,"baseSat":64.00915202997567,"isDark":true,"surfaceStyle":"Raised","attempts":2}</string>
+    <string name="haptic_on_keypress">FollowingSystem</string>
+    <int name="clipboard_limit_local" value="100" />
+    <boolean name="horizontal_candidate_overflow_scroll" value="true" />
+    <string name="last_symbol_layout">Symbol</string>
+    <boolean name="stroke_gesture_enabled" value="false" />
+    <boolean name="popup_on_key_press" value="true" />
+    <boolean name="use_single_rime_session" value="true" />
+    <boolean name="ime_sync_active" value="false" />
+    <boolean name="highlight_first_candidate" value="false" />
+    <int name="split_keyboard_threshold" value="500" />
+    <string name="candidate_index_badge_content">EngineLabel</string>
+    <boolean name="last_share_receive_directory_remembered" value="true" />
+    <int name="aux_bar_radius" value="12" />
+    <string name="normal_mode_theme">PixelDark</string>
+    <string name="last_share_receive_directory" />
+    <boolean name="keep_keyboard_letters_uppercase" value="false" />
+    <string name="preferred_voice_input" />
+    <boolean name="show_voice_input_button" value="false" />
+    <boolean name="expand_keypress_area" value="false" />
+    <boolean name="show_candidate_index_badge" value="false" />
+    <boolean name="allow_ime_in_password_fields" value="false" />
+    <int name="app_prefs_migration_version" value="3" />
+    <boolean name="split_keyboard_align_halves" value="true" />
+    <string name="sound_on_keypress">FollowingSystem</string>
+    <string name="space_key_label_mode">Default</string>
+    <boolean name="haptic_on_keyup" value="false" />
+    <boolean name="theme_fixed_dark_mode" value="true" />
+    <boolean name="haptic_on_repeat" value="false" />
+    <boolean name="show_lang_switch_key" value="true" />
+    <string name="settings_ui_recipe">cmf2026</string>
+    <string name="text_keyboard_layout_profile">ㄅ ㄆ ㄇ ㄈ</string>
+    <boolean name="follow_system_dark_mode" value="false" />
+    <boolean name="split_keyboard_use_landscape_layout" value="false" />
+    <boolean name="split_keyboard_duplicate_middle" value="true" />
+    <boolean name="split_keyboard_enabled" value="true" />
+    <string name="candidate_index_badge_position">TopLeft</string>
+    <boolean name="vivo_keypress_workaround" value="false" />
+    <boolean name="settings_ui_initialized" value="true" />
+    <boolean name="need_notifications" value="true" />
+    <int name="sync_server_scheme_version" value="1" />
+    <int name="clipboard_limit_remote" value="100" />
+    <string name="settings_ui_contrast">standard</string>
+    <string name="stroke_gesture_sensitivity">MEDIUM</string>
+    <boolean name="toolbar_candidate_animation" value="false" />
+    <string name="horizontal_candidate_style">AutoFillWidth</string>
+</map>

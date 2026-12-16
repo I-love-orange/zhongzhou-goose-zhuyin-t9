@@ -1,0 +1,4 @@
+# 默认仅启用新的注音 T9 方案。
+patch:
+  schema_list:
+    - schema: zhuyin_t9

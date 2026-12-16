@@ -1,0 +1,23 @@
+* text=auto eol=lf
+
+*.py text eol=lf
+*.sh text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.lua text eol=lf
+*.tsv text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.cpp text eol=lf
+*.diff text eol=lf
+
+# Large generated data / binaries
+package/external/data/import-1797220923647/zhuyin_t9.dict.yaml linguist-generated=true -diff
+package/external/data/import-1797220923647/lua/zhuyin_t9/annotations.tsv linguist-generated=true -diff
+*.zip binary
+*.otf binary
+*.ttf binary
+*.ttc binary
+**/databases/clbdb binary

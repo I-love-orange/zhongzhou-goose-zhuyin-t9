@@ -1,0 +1,7 @@
+backup_config_files: true
+distribution_code_name: "中州鹅"
+distribution_name: "中州鹅"
+distribution_version: "0.1.3-983-g22f241b71"
+installation_id: "00000000-0000-4000-8000-000000000002"
+rime_version: 1.18.0
+sync_dir: "/storage/emulated/0/Android/data/io.github.sandyyur.zhongzhougoose/files/data/rime/sync"

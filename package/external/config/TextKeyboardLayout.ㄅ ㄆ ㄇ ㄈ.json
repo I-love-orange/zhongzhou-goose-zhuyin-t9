@@ -1,0 +1,1841 @@
+{
+  "default": [
+    [
+      {
+        "type": "MacroKey",
+        "label": "1",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "1"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "2",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "2"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "3",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "3"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "4",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "4"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "5",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "5"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "6",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "6"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "7",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "7"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "8",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "8"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "9",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "9"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "0",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "0"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      }
+    ],
+    [
+      {
+        "type": "MacroKey",
+        "label": "Q",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "q"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "W",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "w"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "E",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "e"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "R",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "r"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "T",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "t"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "Y",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "y"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "U",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "u"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "I",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "i"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "O",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "o"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "P",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "p"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      }
+    ],
+    [
+      {
+        "type": "PlaceholderKey",
+        "weight": 0.05
+      },
+      {
+        "type": "MacroKey",
+        "label": "A",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "a"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "S",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "s"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "D",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "d"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "F",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "f"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "G",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "g"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "H",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "h"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "J",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "j"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "K",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "k"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "L",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "l"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "PlaceholderKey",
+        "weight": 0.05
+      }
+    ],
+    [
+      {
+        "type": "CapsKey",
+        "weight": 0.15
+      },
+      {
+        "type": "MacroKey",
+        "label": "Z",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "z"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "X",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "x"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "C",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "c"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "V",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "v"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "B",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "b"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "N",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "n"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "MacroKey",
+        "label": "M",
+        "tap": {
+          "macro": [
+            {
+              "type": "tap",
+              "keys": [
+                {
+                  "fcitx": "m"
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 0.1
+      },
+      {
+        "type": "BackspaceKey",
+        "weight": 0.15
+      }
+    ],
+    [
+      {
+        "type": "LanguageKey",
+        "weight": 0.15
+      },
+      {
+        "type": "CommaKey",
+        "weight": 0.1
+      },
+      {
+        "type": "SpaceKey",
+        "weight": 0.5
+      },
+      {
+        "type": "SymbolKey",
+        "label": ".",
+        "weight": 0.1
+      },
+      {
+        "type": "ReturnKey",
+        "weight": 0.15
+      }
+    ]
+  ],
+  "rime": {
+    "default": [
+      [
+        {
+          "type": "MacroKey",
+          "label": "1",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "2",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "2"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "3",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "3"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "4",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "4"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "5",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "5"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "6",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "6"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "7",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "7"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "8",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "8"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "9",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "9"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "0",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "0"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        }
+      ],
+      [
+        {
+          "type": "MacroKey",
+          "label": "Q",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "q"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "W",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "w"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "E",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "e"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "R",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "r"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "T",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "t"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "Y",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "y"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "U",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "u"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "I",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "i"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "O",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "o"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "P",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "p"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        }
+      ],
+      [
+        {
+          "type": "PlaceholderKey",
+          "weight": 0.05
+        },
+        {
+          "type": "MacroKey",
+          "label": "A",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "a"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "S",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "s"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "D",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "d"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "F",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "f"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "G",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "g"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "H",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "h"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "J",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "j"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "K",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "k"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "L",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "l"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "PlaceholderKey",
+          "weight": 0.05
+        }
+      ],
+      [
+        {
+          "type": "CapsKey",
+          "weight": 0.15
+        },
+        {
+          "type": "MacroKey",
+          "label": "Z",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "z"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "X",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "x"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "C",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "c"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "V",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "v"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "B",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "b"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "N",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "n"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "MacroKey",
+          "label": "M",
+          "tap": {
+            "macro": [
+              {
+                "type": "tap",
+                "keys": [
+                  {
+                    "fcitx": "m"
+                  }
+                ]
+              }
+            ]
+          },
+          "weight": 0.1
+        },
+        {
+          "type": "BackspaceKey",
+          "weight": 0.15
+        }
+      ],
+      [
+        {
+          "type": "LanguageKey",
+          "weight": 0.15
+        },
+        {
+          "type": "CommaKey",
+          "weight": 0.1
+        },
+        {
+          "type": "SpaceKey",
+          "weight": 0.5
+        },
+        {
+          "type": "SymbolKey",
+          "label": ".",
+          "weight": 0.1
+        },
+        {
+          "type": "ReturnKey",
+          "weight": 0.15
+        }
+      ]
+    ],
+    "zhuyin_t9": {
+      "__meta__": {
+        "candidate_filter_mode": "pinyin"
+      },
+      "default": [
+        [
+          {
+            "type": "CommaKey",
+            "weight": 0.15
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄚ",
+            "displayText": "ㄅ ㄉ ㄚ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄧ",
+            "displayText": "ㄍ ㄐ ㄞ ㄧ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄦ",
+            "displayText": "ㄓ ㄗ ㄢ ㄦ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "BackspaceKey",
+            "weight": 0.15
+          }
+        ],
+        [
+          {
+            "type": "SymbolKey",
+            "label": "。",
+            "weight": 0.15
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄛ",
+            "displayText": "ㄆ ㄊ ㄛ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "4"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄨ",
+            "displayText": "ㄎ ㄑ ㄟ ㄨ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄣ",
+            "displayText": "ㄔ ㄘ ㄣ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "重输",
+            "displayText": "重输",
+            "weight": 0.15,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "Escape"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "type": "LayoutSwitchKey",
+            "label": "符号",
+            "subLabel": "Symbol",
+            "weight": 0.15
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄝ",
+            "displayText": "ㄇ ㄋ ㄜ ㄝ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄩ",
+            "displayText": "ㄏ ㄒ ㄠ ㄩ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄥ",
+            "displayText": "ㄕ ㄙ ㄤ ㄥ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "9"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "0",
+            "weight": 0.15,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "0"
+                }
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "type": "LanguageKey",
+            "weight": 0.15
+          },
+          {
+            "type": "MacroKey",
+            "label": "ㄖ",
+            "displayText": "ㄈ ㄌㄡ ㄖ",
+            "weight": 0.233,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "SpaceKey",
+            "weight": 0.0
+          },
+          {
+            "type": "MacroKey",
+            "label": "声调",
+            "displayText": "ˉ ˊ ˇ ˋ",
+            "weight": 0.2,
+            "tap": {
+              "macro": [
+                {
+                  "type": "tap",
+                  "keys": [
+                    {
+                      "fcitx": "F12"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "数字",
+            "weight": 0.15,
+            "tap": {
+              "macro": [
+                {
+                  "type": "layer",
+                  "mode": "to",
+                  "target": "__layer__:数字"
+                }
+              ]
+            }
+          },
+          {
+            "type": "ReturnKey",
+            "weight": 0.15
+          }
+        ]
+      ]
+    },
+    "__layer__:数字": {
+      "default": [
+        [
+          {
+            "type": "MacroKey",
+            "label": "1",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "1"
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "2",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "2"
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "3",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "3"
+                }
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "type": "MacroKey",
+            "label": "4",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "4"
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "5",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "5"
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "6",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "6"
+                }
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "type": "MacroKey",
+            "label": "7",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "7"
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "8",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "8"
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "9",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "9"
+                }
+              ]
+            }
+          }
+        ],
+        [
+          {
+            "type": "MacroKey",
+            "label": "返回",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "layer",
+                  "mode": "back",
+                  "target": ""
+                }
+              ]
+            }
+          },
+          {
+            "type": "MacroKey",
+            "label": "0",
+            "weight": 0.333,
+            "tap": {
+              "macro": [
+                {
+                  "type": "text",
+                  "text": "0"
+                }
+              ]
+            }
+          },
+          {
+            "type": "BackspaceKey",
+            "weight": 0.333
+          }
+        ]
+      ]
+    }
+  },
+  "text_editor": [
+    [
+      {
+        "type": "LayoutSwitchKey",
+        "label": "ABC",
+        "subLabel": "",
+        "weight": 0.16666667
+      },
+      {
+        "type": "MacroKey",
+        "label": "全选",
+        "weight": 0.16666667,
+        "tap": {
+          "macro": [
+            {
+              "type": "edit",
+              "action": "selectAll"
+            }
+          ]
+        }
+      },
+      {
+        "type": "MacroKey",
+        "label": "剪切",
+        "weight": 0.16666667,
+        "tap": {
+          "macro": [
+            {
+              "type": "edit",
+              "action": "cut"
+            }
+          ]
+        }
+      },
+      {
+        "type": "MacroKey",
+        "label": "复制",
+        "weight": 0.16666667,
+        "tap": {
+          "macro": [
+            {
+              "type": "edit",
+              "action": "copy"
+            }
+          ]
+        }
+      },
+      {
+        "type": "MacroKey",
+        "label": "粘贴",
+        "weight": 0.16666667,
+        "tap": {
+          "macro": [
+            {
+              "type": "edit",
+              "action": "paste"
+            }
+          ]
+        }
+      },
+      {
+        "type": "BackspaceKey",
+        "weight": 0.16666667
+      }
+    ]
+  ]
+}

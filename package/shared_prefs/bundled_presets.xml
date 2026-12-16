@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="installed">
+        <string>bundled/themes/焦糖·深色.json#705</string>
+        <string>bundled/fonts/字体图标.otf#19580</string>
+        <string>bundled/themes/wechat-light.json#782</string>
+        <string>bundled/themes/水彩.json#876</string>
+        <string>bundled/icon_themes/普蓝.json#102311</string>
+        <string>bundled/fonts/theme-fontsets/水彩/fontset.json#41</string>
+        <string>bundled/fonts/theme-fontsets/普蓝/字体图标.otf#19580</string>
+        <string>bundled/icon_themes/无题.json#14531</string>
+        <string>bundled/keyboard_layouts/TextKeyboardLayout.Sandy-数字行26+万象九键.json#60626</string>
+        <string>bundled/keyboard_layouts/TextKeyboardLayout.行之-26键.json#69493</string>
+        <string>bundled/themes/sage-journey.json#797</string>
+        <string>bundled/themes/森林集·write.json#668</string>
+        <string>bundled/themes/industrial-orange-light.json#805</string>
+        <string>bundled/themes/普蓝.json#865</string>
+        <string>bundled/fonts/theme-fontsets/水彩/字体图标.otf#19580</string>
+        <string>bundled/keyboard_layouts/TextKeyboardLayout.大同-9+18+26keys.json#18824</string>
+        <string>bundled/themes/长日将烬.json#677</string>
+        <string>bundled/keyboard_layouts/TextKeyboardLayout.九键布局.json#15475</string>
+        <string>bundled/keyboard_layouts/TextKeyboardLayout.普蓝.json#13406</string>
+        <string>bundled/icon_themes/长日将烬.json#59752</string>
+        <string>bundled/themes/WeChat Dark.json#696</string>
+        <string>bundled/icon_themes/谷歌.json#62441</string>
+        <string>bundled/keyboard_layouts/TextKeyboardLayout.水彩.json#35426</string>
+        <string>bundled/fonts/theme-fontsets/普蓝/fontset.json#41</string>
+        <string>bundled/keyboard_layouts/TextKeyboardLayout.QM-朝花.json#75292</string>
+        <string>bundled/keyboard_layouts/TextKeyboardLayout.行之-万象九键v2.json#34878</string>
+        <string>bundled/icon_themes/水彩.json#289976</string>
+        <string>bundled/themes/isGboard.json#680</string>
+        <string>bundled/themes/github-dark-dim.json#806</string>
+        <string>bundled/themes/焦糖·浅色.json#677</string>
+        <string>bundled/themes/braun-minimal-dark.json#804</string>
+        <string>bundled/themes/braun-minimal-light.json#783</string>
+    </set>
+</map>

@@ -1,0 +1,22 @@
+# Release archives (keep local, do not commit; history is tracked by git commits)
+/releases/
+
+# Restore-package mirror generated at archive time by tools/package_release.py
+/package/external/import-1797220923647/
+
+# Runtime / build artifacts
+__pycache__/
+*.py[cod]
+*.userdb
+*.userdb.*
+*.table.bin
+*.prism.bin
+*.reverse.bin
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
